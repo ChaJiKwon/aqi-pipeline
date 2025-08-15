@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw 
+    description: "contains json raw data"
+    database: AQI_PIPELINE
+    schema: staging
+
+    tables:
+      - name: STAGING_DATA

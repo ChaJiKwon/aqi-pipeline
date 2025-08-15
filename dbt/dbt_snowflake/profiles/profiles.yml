@@ -1,0 +1,25 @@
+dbt_snowflake:
+  outputs:
+    dev:
+      account: dp05527.ap-southeast-2
+      database: AQI_PIPELINE
+      password: Abcd@3141592654
+      role: ACCOUNTADMIN
+      schema: aqi_warehouse
+      threads: 1
+      type: snowflake
+      user: vu03
+      warehouse: COMPUTE_WH
+  target: dev
+dbt_transform:
+  outputs:
+    dev:
+      dbname: data_warehouse
+      host: localhost
+      pass: khoaidaica123
+      port: 5432
+      schema: data_warehouse
+      threads: 5
+      type: postgres
+      user: postgres
+  target: dev
